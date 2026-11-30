@@ -94,6 +94,9 @@ so the spread counts as one trade.
 - Delta 0.35–0.60. Size so a stop at −50% loses about 2% of current account value. At most 1 new pick per day and
   2 open at once. Only with a multi-week trend (price above both 20- and 50-day averages for calls, below for puts)
   **and** relative strength vs. SPY. Target +60% to +100%, `exitBy` 14 calendar days before expiration.
+- **Lock in half at +30%**: when a pick's bid is 30% or more above its entry, sell half the contracts (round down)
+  and move the stop on the rest to break-even. Stops can't protect against overnight or weekend gaps; banking half
+  does.
 - **Sell a pick as soon as it stops meeting the entry rules**: for a call, the stock is below its 20-day average at a
   check-in; for a put, above it. Don't wait for the stop. Look for a replacement among stocks that do qualify,
   checking a broad list (tech, retail, health care, energy, banks), not only the names already traded.
@@ -128,3 +131,6 @@ winning**, based on the account's own results or clear market evidence. When you
 - 2026-11-25: volatility pause for the Selling book. The $735/$740 call spread was stopped out (−$246) by a 5.3% SPY
   gap; QQQ then moved −5.4%, +7.9%, −2.6% and −3.8% on consecutive days. No new spreads while SPY or QQQ moved >2%
   in any of the last 3 sessions.
+- 2026-11-30: picks sell half at +30%. The WMT calls were +32% (bid $6.50 vs $4.95) on Friday with the stop moved to
+  break-even, then WMT fell 3.1% over the weekend and they opened at $4.10, below the stop: −$680 instead of a gain.
+  Selling half at +30% would have locked in about +$620 on 4 contracts.
