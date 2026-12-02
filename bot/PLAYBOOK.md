@@ -72,7 +72,9 @@ so the spread counts as one trade.
 - **Only on trend days, and only in the trend's direction.** Calls on a trend day up, puts on a trend day down.
   No bounce or reversal bets; no trades on range days. Not before 10:30am ET (the opening range must exist).
 - $100–$500 per trade. At most **2 new per day** and **2 open at once**. SPY, QQQ, IWM only, spread ≤ 3% of mid.
-- Prefer 1 day to expiration; same-day (0DTE) only at the 10:37am check-in. No new trades at the 3:37pm check-in.
+- Prefer 1 day to expiration; same-day (0DTE) only at the 10:37am check-in. **No new short-dated trades at the
+  3:37pm check-in** (not even 1–2 day ones): an option bought late in the day loses most of a day's time value
+  overnight before the trend can follow through.
 - Delta 0.40–0.55. Stop −35%, target +50%, `exitBy` = 3:30pm New York time on the expiration date
   (20:30Z in winter, 19:30Z in summer).
 
@@ -134,3 +136,5 @@ winning**, based on the account's own results or clear market evidence. When you
 - 2026-11-30: picks sell half at +30%. The WMT calls were +32% (bid $6.50 vs $4.95) on Friday with the stop moved to
   break-even, then WMT fell 3.1% over the weekend and they opened at $4.10, below the stop: −$680 instead of a gain.
   Selling half at +30% would have locked in about +$620 on 4 contracts.
+- 2026-12-02: no 0-2 day entries at the 3:37pm check-in. 2 SPY $740 calls (1 day to expiry) bought at $2.34 at
+  3:38pm Tue were $0.56 at 10:38am Wed with SPY only −0.2% (−$356): late entries pay a full day of time decay.
