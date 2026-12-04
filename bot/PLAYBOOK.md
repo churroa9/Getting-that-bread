@@ -68,13 +68,13 @@ so the spread counts as one trade.
    - You may tighten a long option's stop to break-even once it is up 30% or more; say so in notes.
 4. **Open new trades** only if the rules below allow. It is fine, and often right, to make no trade. Say why in notes.
 
-### Book 1: Short-dated ("short"): long calls or puts, 0–2 days to expiration
+### Book 1: Short-dated ("short"): long calls or puts expiring the same day (0DTE)
 - **Only on trend days, and only in the trend's direction.** Calls on a trend day up, puts on a trend day down.
   No bounce or reversal bets; no trades on range days. Not before 10:30am ET (the opening range must exist).
 - $100–$500 per trade. At most **2 new per day** and **2 open at once**. SPY, QQQ, IWM only, spread ≤ 3% of mid.
-- Prefer 1 day to expiration; same-day (0DTE) only at the 10:37am check-in. **No new short-dated trades at the
-  3:37pm check-in** (not even 1–2 day ones): an option bought late in the day loses most of a day's time value
-  overnight before the trend can follow through.
+- **Same-day only: no overnight holds.** Buy options expiring today (0DTE) at the 10:37am or 12:37pm check-in and
+  sell them by 3:30pm the same day. No new short-dated trades at the 3:37pm check-in. Holding a 1-day option
+  overnight paid a full day of time decay and the gap risk, and trend days didn't carry into the next morning.
 - Delta 0.40–0.55. Stop −35%, target +50%, `exitBy` = 3:30pm New York time on the expiration date
   (20:30Z in winter, 19:30Z in summer).
 
@@ -138,3 +138,6 @@ winning**, based on the account's own results or clear market evidence. When you
   Selling half at +30% would have locked in about +$620 on 4 contracts.
 - 2026-12-02: no 0-2 day entries at the 3:37pm check-in. 2 SPY $740 calls (1 day to expiry) bought at $2.34 at
   3:38pm Tue were $0.56 at 10:38am Wed with SPY only −0.2% (−$356): late entries pay a full day of time decay.
+- 2026-12-04: short-dated trades are same-day only (0DTE, opened at 10:37 or 12:37, sold by 3:30pm). A 1-day SPY
+  $740 call bought at 12:38pm Thu on a trend day up was $0.10 by 10:38am Fri after SPY fell 1.2% overnight (−$260).
+  Two overnight holds in a row lost (−$616 total); the short-dated wins were trends caught within the day.
